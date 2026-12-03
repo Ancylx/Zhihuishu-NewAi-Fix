@@ -26,6 +26,11 @@
 limitSpeed = 1.0
 ```
 
+### 配套补丁工具 fix-kit/
+
+`fix-kit/` 是面向**已打包 exe** 的二进制补丁工具集（诊断脚本、看门狗、exe 重建工具），
+用于无法重新构建源码时直接修复发行版，详见 [`fix-kit/README.md`](fix-kit/README.md)。
+
 ------
 #### 2026/11/29 Autovisor-3.19.0 更新
 
