@@ -2,7 +2,7 @@
 
 **作者：** loory
 
-> 本仓库是 [`lllzzzyyyan-gif/Zhihuishu-NewAi`](https://github.com/lllzzzyyyan-gif/Zhihuishu-NewAi) 的私有修改版（v3.19.0，MIT），
+> 本仓库是 [`lllzzzyyyan-gif/Zhihuishu-NewAi`](https://github.com/lllzzzyyyan-gif/Zhihuishu-NewAi) 的修改版（v3.19.0，MIT），
 > 在源码层修复了实际运行中遇到的若干问题，其余功能与上游一致。
 
 ### 本仓库相对上游的修改
